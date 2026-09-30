@@ -45,6 +45,20 @@ _**Just put it on there lol**_
 
 ---
 
+# Burnt Marshmallow on a Stick
+
+**Ingredients:**
+
+* Roasted Marshmallow on a Stick
+
+**Output:** Burnt Marshmallow on a Stick ×1
+
+<img width="507" height="204" alt="Vnmvbm1Jwx" src="https://github.com/user-attachments/assets/eb7c18a3-8c69-44ee-8863-7a899640c68b" />
+
+_**Why would you put it back on?**_
+
+---
+
 # Biscuit
 
 **Ingredients:**
