@@ -1,8 +1,4 @@
-# Recipes
-
-Recipes for all items added by the mod.
-
-## Marshmallow
+# Marshmallow
 
 **Ingredients:**
 
@@ -14,7 +10,7 @@ Recipes for all items added by the mod.
 
 ---
 
-## Marshmallow on a Stick
+# Marshmallow on a Stick
 
 **Ingredients:**
 
@@ -25,7 +21,7 @@ Recipes for all items added by the mod.
 
 ---
 
-## Roasted Marshmallow on a Stick
+# Roasted Marshmallow on a Stick
 
 **Ingredients:**
 
@@ -35,7 +31,7 @@ Recipes for all items added by the mod.
 
 ---
 
-## Biscuit
+# Biscuit
 
 **Ingredients:**
 
@@ -46,7 +42,7 @@ Recipes for all items added by the mod.
 
 ---
 
-## Chocolate
+# Chocolate
 
 **Ingredients:**
 
@@ -58,7 +54,7 @@ Recipes for all items added by the mod.
 
 ---
 
-## Empty S'more
+# Empty S'more
 
 **Ingredients:**
 
@@ -69,7 +65,7 @@ Recipes for all items added by the mod.
 
 ---
 
-## S'more
+# S'more
 
 **Ingredients:**
 
