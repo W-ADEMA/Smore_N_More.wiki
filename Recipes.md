@@ -59,6 +59,20 @@ _**Why would you put it back on?**_
 
 ---
 
+# Charcoal
+
+**Ingredients:**
+
+* Burnt Marshmallow on a Stick
+
+**Output:** Charcoal ×1
+
+<img width="507" height="204" alt="java_ZjdDx3KVxw" src="https://github.com/user-attachments/assets/a8d4b1a5-8396-417c-a5ec-874d6da3492d" />
+
+_**Shapeless recipe**_
+
+---
+
 # Biscuit
 
 **Ingredients:**
