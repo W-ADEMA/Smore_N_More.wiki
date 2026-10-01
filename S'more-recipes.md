@@ -29,3 +29,20 @@ _**Shaped recipe**_
 <img width="507" height="204" alt="java_8jo28Arpx2" src="https://github.com/user-attachments/assets/7f17fb9f-0549-4490-9679-f34b419eadc5" />
 
 _**Shaped recipe**_
+
+---
+
+# Flaming s'more
+
+**Ingredients:**
+
+* Biscuit x2
+* Chocolate
+* Roasted marshmallow on a stick
+* Blaze powder
+
+**Output:** Flaming s'more ×1
+
+<img width="507" height="204" alt="flaming_smore" src="https://github.com/user-attachments/assets/b075c475-a545-47ba-b796-f033e777915b" />
+
+_**Shaped recipe**_
