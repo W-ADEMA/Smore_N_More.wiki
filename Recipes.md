@@ -104,30 +104,16 @@ _**Shapeless recipe**_
 
 ---
 
-# Empty S'more
+# S'more
 
 **Ingredients:**
 
 * Biscuit x2
 * Chocolate
-
-**Output:** Empty S'more ×1
-
-<img width="507" height="204" alt="gfKaYP2i8l" src="https://github.com/user-attachments/assets/234f6326-5a6c-469a-9909-a6c0a34bbbd5" />
-
-_**Shaped recipe**_
-
----
-
-# S'more
-
-**Ingredients:**
-
-* Empty S'more
 * Roasted marshmallow on a stick
 
 **Output:** S'more ×1
 
-<img width="507" height="204" alt="java_PyTUOrBaO1" src="https://github.com/user-attachments/assets/bb3413ea-0be0-4bf9-b561-6d2d52e3446a" />
+<img width="507" height="204" alt="java_wOkaxXnOWI" src="https://github.com/user-attachments/assets/ecdee72e-813b-49e1-bb91-3d640dd49873" />
 
 _**Shapeless recipe**_
