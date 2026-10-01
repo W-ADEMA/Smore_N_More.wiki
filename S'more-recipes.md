@@ -46,3 +46,20 @@ _**Shaped recipe**_
 <img width="507" height="204" alt="flaming_smore" src="https://github.com/user-attachments/assets/b075c475-a545-47ba-b796-f033e777915b" />
 
 _**Shaped recipe**_
+
+---
+
+# Wet s'more
+
+**Ingredients:**
+
+* Biscuit x2
+* Chocolate
+* Roasted marshmallow on a stick
+* Kelp
+
+**Output:** Wet s'more ×1
+
+<img width="507" height="204" alt="wet_smore" src="https://github.com/user-attachments/assets/52146ccb-8e09-4663-a392-0b67a262d9b9" />
+
+_**Shaped recipe**_
