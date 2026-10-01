@@ -63,3 +63,18 @@ _**Shaped recipe**_
 <img width="507" height="204" alt="wet_smore" src="https://github.com/user-attachments/assets/52146ccb-8e09-4663-a392-0b67a262d9b9" />
 
 _**Shaped recipe**_
+
+---
+
+# Golden s'more
+
+**Ingredients:**
+
+* Gold ingot x8
+* S'more
+
+**Output:** Golden s'more ×1
+
+<img width="507" height="204" alt="golden_smore" src="https://github.com/user-attachments/assets/ccf59be7-b5d2-4a3d-bf09-86d6b0ff4315" />
+
+_**Shaped recipe**_
