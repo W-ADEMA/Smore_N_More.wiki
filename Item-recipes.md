@@ -59,6 +59,21 @@ _**Why would you put it back on?**_
 
 ---
 
+# Marshmallow Sword
+
+**Ingredients:**
+
+* Marshmallow x2
+* Stick
+
+**Output:** Marshmallow Sword ×1
+
+<img width="507" height="204" alt="marshmallow_sword" src="https://github.com/user-attachments/assets/c4f6bcae-85ce-451b-b541-8faedaa43aca" />
+
+_**Shaped recipe**_
+
+---
+
 # Charcoal
 
 **Ingredients:**
