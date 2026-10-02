@@ -95,3 +95,20 @@ _**Shaped recipe**_
 <img width="507" height="204" alt="ender_smore" src="https://github.com/user-attachments/assets/da2effe3-741e-4de1-afdd-d2ac334087b3" />
 
 _**Shaped recipe**_
+
+---
+
+# Fishy s'more
+
+**Ingredients:**
+
+* Biscuit x2
+* Chocolate
+* Roasted marshmallow on a stick
+* Tropical fish
+
+**Output:** Fishy s'more ×1
+
+<img width="507" height="204" alt="fishy_smore" src="https://github.com/user-attachments/assets/b5f4db03-fc0a-482a-9957-88613dd6e37f" />
+
+_**Shaped recipe**_
