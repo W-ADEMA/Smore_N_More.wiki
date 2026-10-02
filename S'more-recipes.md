@@ -78,3 +78,20 @@ _**Shaped recipe**_
 <img width="507" height="204" alt="golden_smore" src="https://github.com/user-attachments/assets/ccf59be7-b5d2-4a3d-bf09-86d6b0ff4315" />
 
 _**Shaped recipe**_
+
+---
+
+# Ender s'more
+
+**Ingredients:**
+
+* Biscuit x2
+* Chocolate
+* Roasted marshmallow on a stick
+* Chorus fruit
+
+**Output:** Ender s'more ×1
+
+<img width="507" height="204" alt="ender_smore" src="https://github.com/user-attachments/assets/da2effe3-741e-4de1-afdd-d2ac334087b3" />
+
+_**Shaped recipe**_
