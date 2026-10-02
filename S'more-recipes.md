@@ -112,3 +112,20 @@ _**Shaped recipe**_
 <img width="507" height="204" alt="fishy_smore" src="https://github.com/user-attachments/assets/b5f4db03-fc0a-482a-9957-88613dd6e37f" />
 
 _**Shaped recipe**_
+
+---
+
+# Zombie s'more
+
+**Ingredients:**
+
+* Biscuit x2
+* Chocolate
+* Roasted marshmallow on a stick
+* Rotten flesh
+
+**Output:** Zombie s'more ×1
+
+<img width="506" height="202" alt="zombie_smore" src="https://github.com/user-attachments/assets/c06b7156-fd53-4b65-9169-db34bc6f3bb3" />
+
+_**Shaped recipe**_
