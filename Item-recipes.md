@@ -55,7 +55,7 @@ _**Just put it on there lol**_
 
 <img width="507" height="204" alt="Vnmvbm1Jwx" src="https://github.com/user-attachments/assets/eb7c18a3-8c69-44ee-8863-7a899640c68b" />
 
-_**Why would you put it back on?**_
+_**What did you think was going to happen?**_
 
 ---
 
